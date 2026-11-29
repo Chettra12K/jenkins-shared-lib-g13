@@ -1,7 +1,11 @@
+import utils.docker.Constant;
+// import utils.docker.*;  
 def call(){
-    sh"""
-        whoami
-        curl ifconfig.me
-        echo "Welcome to Share Library"
-    """
+   sh """
+    echo "${Constant.EMAIL_MESSAGE}"
+    whoami 
+    curl ifconfig.me 
+    echo "Welcome to Shared Library " 
+   """
+
 }
